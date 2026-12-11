@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marco — Project Cyber-Folio | Home</title>
+  <meta name="description" content="Sito personale e Progetto di Vita di Marco, studente di 5ª Informatica all'IIS A. Greppi. Scopri chi sono, il mio percorso a scuola, i miei fumetti di supereroi e il mio futuro.">
+  <link rel="icon" type="image/png" href="img/emblema-marco.png">
+
+  <!-- Stili locali 100% offline-first (Obsidian Cyber Protocol) -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body id="top" data-page="home" data-root=".">
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+  <!-- Luci ambientali decorative -->
+  <div class="ambient-conduits" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--purple"></div>
+    <div class="ambient-orb ambient-orb--cyan"></div>
+    <div class="ambient-orb ambient-orb--mint"></div>
+  </div>
+
+  <!-- Header HUD condiviso (gestito da js/shell.js) -->
+  <header id="site-header">
+    <noscript>
+      <div class="container" style="padding:16px 0;">
+        <strong>Project Cyber-Folio — Marco (5ª Informatica)</strong> —
+        <a href="index.html">Home</a> |
+        <a href="chi-sono.html">Chi sono</a> |
+        <a href="percorso.html">Il mio percorso</a> |
+        <a href="fumetti.html">I miei fumetti</a> |
+        <a href="futuro.html">Il mio futuro</a>
+      </div>
+    </noscript>
+  </header>
+
+  <main id="main-content">
+    <!-- Barra Telemetria & Breadcrumb -->
+    <section class="section--tight" aria-label="Posizione nel sito">
+      <div class="container">
+        <div class="telemetry-bar">
+          <div class="telemetry-bar__crumbs">
+            <span class="badge badge--cyan">
+              <span class="pulse-dot pulse-dot--cyan" aria-hidden="true"></span>
+              SYS_ONLINE
+            </span>
+            <span aria-hidden="true">/</span>
+            <strong>NEXUS</strong>
+            <span aria-hidden="true">/</span>
+            <span style="color:var(--secondary);">Esame di Stato 2027</span>
+            <span aria-hidden="true">/</span>
+            <span style="color:var(--tertiary-fixed-dim);">IIS "A. Greppi" • 5ª Informatica</span>
+          </div>
+          <div class="telemetry-bar__right">
+            <span style="display:inline-flex;align-items:center;gap:6px;">
+              <span data-icon="verified"></span>
+              <span>Portfolio Personale &amp; Progetto di Vita</span>
+            </span>
+            <span class="badge badge--neutral">
+              <span data-icon="terminal"></span>
+              <span>Modalità Presentazione</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione Hero & Avatar Exosuit -->
+    <section class="section" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Colonna sinistra: Titolo, Balloon Easy-to-Read e Azioni -->
+          <div class="hero-copy">
+            <div>
+              <span class="badge badge--cyan">
+                <span class="pulse-dot pulse-dot--cyan" aria-hidden="true"></span>
+                Colloquio di Maturità • A.S. 2026-2027
+              </span>
+            </div>
+
+            <div>
+              <h1 id="hero-heading" class="hero-title">
+                Portfolio <span class="hero-title__accent">Digitale</span>
+              </h1>
+              <p class="hero-subtitle">
+                5 anni di crescita, informatica, robotica e fumetti
+              </p>
+            </div>
+
+            <!-- Balloon di benvenuto in prima persona (Easy-to-Read) -->
+            <div class="speech-balloon" role="region" aria-label="Messaggio di benvenuto di Marco">
+              <div class="speech-balloon__head">
+                <div class="speech-balloon__icon">
+                  <span data-icon="smart_toy"></span>
+                </div>
+                <div>
+                  <div class="speech-balloon__kicker">Messaggio di benvenuto // Marco</div>
+                  <h2 style="font-size:1.35rem;margin:0;">Ciao! Io sono Marco. Benvenuto nel mio sito!</h2>
+                </div>
+              </div>
+              <p>
+                Questo sito racconta chi sono e cosa ho fatto nei miei cinque anni all'IIS "A. Greppi" in Informatica.
+              </p>
+              <p>
+                Qui trovi <strong>quattro sezioni semplici</strong>: le mie passioni, i lavori fatti a scuola (come la <strong>robotica LEGO Spike</strong> e le esperienze alla <strong>Biblioteca di Lesmo</strong> e alla <strong>Cooperativa Millemani</strong>), i miei <strong>fumetti di supereroi</strong> disegnati a mano con l'aiuto dell'IA e i miei sogni per il futuro.
+              </p>
+              <div class="speech-balloon__foot">
+                <span style="display:inline-flex;align-items:center;gap:6px;color:var(--tertiary-fixed-dim);">
+                  <span data-icon="check_circle"></span>
+                  <span>Navigazione sempre chiara (Zero Cul-de-Sac)</span>
+                </span>
+                <span>// 100% consultabile anche offline</span>
+              </div>
+            </div>
+
+            <!-- Azioni primarie -->
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#pilastri-missione">
+                <span data-icon="rocket_launch"></span>
+                <span>Inizia il Tour Guidato</span>
+                <span data-icon="arrow_forward"></span>
+              </a>
+              <a class="btn btn-secondary" href="#mappa-architettura">
+                <span data-icon="account_tree"></span>
+                <span>Esplora Mappa del Sito</span>
+              </a>
+            </div>
+
+            <!-- Badge di identità e strumenti -->
+            <div class="hero-specs" aria-label="Strumenti e passioni principali">
+              <span class="badge badge--purple">Fumetti • Supereroi • Teatro Ikigai</span>
+              <span class="badge badge--mint">Robotica: LEGO Spike Prime</span>
+              <span class="badge badge--cyan">Web &amp; IA: HTML • CSS • JS • GitHub</span>
+            </div>
+          </div>
+
+          <!-- Colonna destra: Pedestal Avatar Exosuit di Marco -->
+          <div class="avatar-pedestal">
+            <div class="avatar-pedestal__meta">
+              <span class="badge badge--cyan">
+                <span class="pulse-dot pulse-dot--cyan" aria-hidden="true"></span>
+                Pilota: Marco // 5ª Info
+              </span>
+              <span class="badge badge--purple">Exosuit MK-V • 2027</span>
+            </div>
+
+            <div class="avatar-frame">
+              <div class="avatar-frame__viewport">
+                <img
+                  class="avatar-frame__img"
+                  src="img/avatar-marco-exosuit.png"
+                  alt="Avatar di Marco con armatura futuristica nera e linee luminose arcobaleno"
+                  width="325"
+                  height="776"
+                >
+                <div class="avatar-frame__scan" aria-hidden="true"></div>
+                <div class="avatar-frame__overlay">
+                  <div class="avatar-frame__id">
+                    <span data-icon="shield" style="color:var(--primary-accent);font-size:1.25rem;"></span>
+                    <div>
+                      <strong>IDENTITÀ MARCO</strong>
+                      <span>Creatività • Costanza • Supereroi</span>
+                    </div>
+                  </div>
+                  <span class="badge badge--mint">Pronto</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pedestal-bar" aria-hidden="true"></div>
+
+            <div class="avatar-stats" aria-label="Riepilogo rapido del portfolio">
+              <div class="avatar-stat">
+                <span class="avatar-stat__value" style="color:var(--primary-fixed);">5 ANNI</span>
+                <span class="avatar-stat__label">Villa Greppi</span>
+              </div>
+              <div class="avatar-stat">
+                <span class="avatar-stat__value" style="color:var(--secondary);">4 MODULI</span>
+                <span class="avatar-stat__label">Sezioni Sito</span>
+              </div>
+              <div class="avatar-stat">
+                <span class="avatar-stat__value" style="color:var(--tertiary-fixed-dim);">17 EROI</span>
+                <span class="avatar-stat__label">Universo Fumetti</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- I 4 Pilastri della Presentazione -->
+    <section class="section" id="pilastri-missione" aria-labelledby="pilastri-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <div class="section-eyebrow" style="color:var(--secondary);">
+              <span class="pulse-dot pulse-dot--purple" aria-hidden="true"></span>
+              <span>Navigazione Modulare d'Esame</span>
+            </div>
+            <h2 id="pilastri-heading">I 4 Pilastri della Presentazione</h2>
+          </div>
+          <p class="section-lead">
+            Scegli una sezione grande qui sotto per scoprire la mia storia. Da ogni pagina puoi sempre tornare alla Home con un clic.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <!-- PILASTRO 01: Chi sono (Viola) -->
+          <article class="pillar-card pillar-card--purple">
+            <div>
+              <div class="pillar-card__top">
+                <div class="pillar-card__icon">
+                  <span data-icon="badge"></span>
+                </div>
+                <span class="pillar-card__tag">Pilastro 01 // Identità</span>
+              </div>
+              <h3>Chi sono</h3>
+              <p>
+                La mia tessera da supereroe, le cose che mi piacciono (palestra, pizza speck e zola, LEGO, videogame e fumetti), il teatro con <strong>Ikigai</strong> e le persone importanti della mia vita.
+              </p>
+              <div class="pillar-card__chips">
+                <a class="pillar-chip" href="chi-sono.html#carta-identita">
+                  <span data-icon="arrow_right"></span>
+                  <span>Carta d'identità</span>
+                </a>
+                <a class="pillar-chip" href="chi-sono.html#passioni">
+                  <span data-icon="arrow_right"></span>
+                  <span>Cosa mi piace</span>
+                </a>
+                <a class="pillar-chip" href="chi-sono.html#superpoteri">
+                  <span data-icon="arrow_right"></span>
+                  <span>Superpoteri &amp; Ikigai</span>
+                </a>
+                <a class="pillar-chip" href="chi-sono.html#persone-importanti">
+                  <span data-icon="arrow_right"></span>
+                  <span>Persone importanti</span>
+                </a>
+              </div>
+            </div>
+            <a class="pillar-card__cta" href="chi-sono.html">
+              <span>Apri la sezione Chi sono</span>
+              <span data-icon="arrow_forward"></span>
+            </a>
+          </article>
+
+          <!-- PILASTRO 02: Il mio percorso a scuola (Cyan) -->
+          <article class="pillar-card pillar-card--cyan">
+            <div>
+              <div class="pillar-card__top">
+                <div class="pillar-card__icon">
+                  <span data-icon="terminal"></span>
+                </div>
+                <span class="pillar-card__tag">Pilastro 02 // Scuola</span>
+              </div>
+              <h3>Il mio percorso a scuola</h3>
+              <p>
+                I miei cinque anni all'IIS Villa Greppi: informatica al PC, robotica <strong>LEGO Spike</strong>, esperienze alla <strong>Biblioteca di Lesmo</strong> e alla <strong>Cooperativa Millemani</strong>, autonomia nella spesa, Inglese e Italiano.
+              </p>
+              <div class="pillar-card__chips">
+                <a class="pillar-chip" href="percorso.html#timeline">
+                  <span data-icon="arrow_right"></span>
+                  <span>Linea del tempo 1ª–5ª</span>
+                </a>
+                <a class="pillar-chip" href="percorso.html#lego-spike">
+                  <span data-icon="arrow_right"></span>
+                  <span>LEGO Spike &amp; Robotica</span>
+                </a>
+                <a class="pillar-chip" href="percorso.html#fsl">
+                  <span data-icon="arrow_right"></span>
+                  <span>FSL: Lesmo &amp; Millemani</span>
+                </a>
+                <a class="pillar-chip" href="percorso.html#autonomia">
+                  <span data-icon="arrow_right"></span>
+                  <span>Denaro e spesa</span>
+                </a>
+              </div>
+            </div>
+            <a class="pillar-card__cta" href="percorso.html">
+              <span>Apri Il mio percorso a scuola</span>
+              <span data-icon="arrow_forward"></span>
+            </a>
+          </article>
+
+          <!-- PILASTRO 03: I miei fumetti (Ambra) -->
+          <article class="pillar-card pillar-card--amber">
+            <div>
+              <div class="pillar-card__top">
+                <div class="pillar-card__icon">
+                  <span data-icon="brush"></span>
+                </div>
+                <span class="pillar-card__tag">Pilastro 03 // Fumetti &amp; IA</span>
+              </div>
+              <h3>I miei fumetti</h3>
+              <p>
+                La mia passione più grande: storie d'azione e supereroi inventati e disegnati da me su carta, il lettore tavola per tavola, l'universo dei miei personaggi e i miei esperimenti con l'Intelligenza Artificiale.
+              </p>
+              <div class="pillar-card__chips">
+                <a class="pillar-chip" href="fumetti.html#galleria">
+                  <span data-icon="arrow_right"></span>
+                  <span>Galleria fumetti</span>
+                </a>
+                <a class="pillar-chip" href="fumetti/lettore.html">
+                  <span data-icon="arrow_right"></span>
+                  <span>Lettore tavola per tavola</span>
+                </a>
+                <a class="pillar-chip" href="fumetti.html#personaggi">
+                  <span data-icon="arrow_right"></span>
+                  <span>I miei supereroi</span>
+                </a>
+                <a class="pillar-chip" href="fumetti.html#fumetti-ia">
+                  <span data-icon="arrow_right"></span>
+                  <span>I miei fumetti e l'IA</span>
+                </a>
+              </div>
+            </div>
+            <a class="pillar-card__cta" href="fumetti.html">
+              <span>Apri I miei fumetti</span>
+              <span data-icon="arrow_forward"></span>
+            </a>
+          </article>
+
+          <!-- PILASTRO 04: Il mio futuro (Verde Mint) -->
+          <article class="pillar-card pillar-card--emerald">
+            <div>
+              <div class="pillar-card__top">
+                <div class="pillar-card__icon">
+                  <span data-icon="explore"></span>
+                </div>
+                <span class="pillar-card__tag">Pilastro 04 // Futuro</span>
+              </div>
+              <h3>Il mio futuro</h3>
+              <p>
+                Cosa vorrei fare dopo la scuola: lavorare in un posto sereno, continuare palestra e teatro con <strong>Ikigai</strong>, realizzare i miei sogni e diventare ogni giorno più autonomo.
+              </p>
+              <div class="pillar-card__chips">
+                <a class="pillar-chip" href="futuro.html#dopo-scuola">
+                  <span data-icon="arrow_right"></span>
+                  <span>Dopo la scuola vorrei…</span>
+                </a>
+                <a class="pillar-chip" href="futuro.html#sogni">
+                  <span data-icon="arrow_right"></span>
+                  <span>I miei sogni</span>
+                </a>
+                <a class="pillar-chip" href="futuro.html#autonomie">
+                  <span data-icon="arrow_right"></span>
+                  <span>Cosa sto imparando da solo</span>
+                </a>
+              </div>
+            </div>
+            <a class="pillar-card__cta" href="futuro.html">
+              <span>Apri Il mio futuro</span>
+              <span data-icon="arrow_forward"></span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mappa di Navigazione Integrale (Albero Interattivo) -->
+    <section class="section section--dark" id="mappa-architettura" aria-labelledby="mappa-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <div class="section-eyebrow">
+              <span data-icon="account_tree"></span>
+              <span>Architettura del Sito // Mappa Interattiva</span>
+            </div>
+            <h2 id="mappa-heading">Mappa di Navigazione Integrale</h2>
+          </div>
+          <span class="badge badge--mint">
+            <span class="pulse-dot pulse-dot--mint" aria-hidden="true"></span>
+            Zero Cul-de-Sac: clicca su qualsiasi sezione
+          </span>
+        </div>
+
+        <div class="arch-tree">
+          <div class="arch-tree__root">
+            <div class="arch-tree__root-node">
+              <span data-icon="home" style="color:var(--primary-accent);"></span>
+              <span>Home — Mission Control</span>
+              <span class="badge badge--cyan">Sei qui</span>
+            </div>
+            <div class="arch-tree__trunk" aria-hidden="true"></div>
+          </div>
+
+          <div class="arch-tree__branches">
+            <!-- Ramo 1: Chi sono -->
+            <div class="arch-branch arch-branch--purple">
+              <a class="arch-branch__head" href="chi-sono.html">
+                <span data-icon="badge" style="color:var(--secondary);"></span>
+                <span>01. Chi sono</span>
+              </a>
+              <div class="arch-branch__leaves">
+                <a class="arch-branch__leaf" href="chi-sono.html#carta-identita">
+                  <span data-icon="arrow_right"></span>
+                  <span>La mia carta d'identità</span>
+                </a>
+                <a class="arch-branch__leaf" href="chi-sono.html#passioni">
+                  <span data-icon="arrow_right"></span>
+                  <span>Le cose che mi piacciono</span>
+                </a>
+                <a class="arch-branch__leaf" href="chi-sono.html#superpoteri">
+                  <span data-icon="arrow_right"></span>
+                  <span>I miei superpoteri</span>
+                </a>
+                <a class="arch-branch__leaf" href="chi-sono.html#persone-importanti">
+                  <span data-icon="arrow_right"></span>
+                  <span>Le persone importanti</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Ramo 2: Il mio percorso a scuola -->
+            <div class="arch-branch arch-branch--cyan">
+              <a class="arch-branch__head" href="percorso.html">
+                <span data-icon="school" style="color:var(--primary-accent);"></span>
+                <span>02. Il mio percorso</span>
+              </a>
+              <div class="arch-branch__leaves">
+                <a class="arch-branch__leaf" href="percorso.html#timeline">
+                  <span data-icon="arrow_right"></span>
+                  <span>Linea del tempo 1ª → 5ª</span>
+                </a>
+                <a class="arch-branch__leaf" href="percorso.html#informatica">
+                  <span data-icon="arrow_right"></span>
+                  <span>Informatica &amp; LEGO Spike</span>
+                </a>
+                <a class="arch-branch__leaf" href="percorso/come-ho-costruito-il-sito.html">
+                  <span data-icon="arrow_right"></span>
+                  <span>Come ho costruito il sito</span>
+                </a>
+                <a class="arch-branch__leaf" href="percorso.html#fsl">
+                  <span data-icon="arrow_right"></span>
+                  <span>FSL: Lesmo &amp; Millemani</span>
+                </a>
+                <a class="arch-branch__leaf" href="percorso.html#autonomia">
+                  <span data-icon="arrow_right"></span>
+                  <span>Autonomia: denaro e spesa</span>
+                </a>
+                <a class="arch-branch__leaf" href="percorso.html#materie">
+                  <span data-icon="arrow_right"></span>
+                  <span>Inglese, Italiano &amp; Uscite</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Ramo 3: I miei fumetti -->
+            <div class="arch-branch arch-branch--amber">
+              <a class="arch-branch__head" href="fumetti.html">
+                <span data-icon="brush" style="color:var(--amber-light);"></span>
+                <span>03. I miei fumetti</span>
+              </a>
+              <div class="arch-branch__leaves">
+                <a class="arch-branch__leaf" href="fumetti.html#galleria">
+                  <span data-icon="arrow_right"></span>
+                  <span>Galleria fumetti</span>
+                </a>
+                <a class="arch-branch__leaf" href="fumetti/lettore.html">
+                  <span data-icon="arrow_right"></span>
+                  <span>Lettore tavola per tavola</span>
+                </a>
+                <a class="arch-branch__leaf" href="fumetti.html#personaggi">
+                  <span data-icon="arrow_right"></span>
+                  <span>Universo dei personaggi</span>
+                </a>
+                <a class="arch-branch__leaf" href="fumetti.html#fumetti-ia">
+                  <span data-icon="arrow_right"></span>
+                  <span>I miei fumetti e l'IA</span>
+                </a>
+                <a class="arch-branch__leaf" href="fumetti.html#come-nasce">
+                  <span data-icon="arrow_right"></span>
+                  <span>Come nasce un mio fumetto</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Ramo 4: Il mio futuro -->
+            <div class="arch-branch arch-branch--emerald">
+              <a class="arch-branch__head" href="futuro.html">
+                <span data-icon="explore" style="color:var(--tertiary-fixed-dim);"></span>
+                <span>04. Il mio futuro</span>
+              </a>
+              <div class="arch-branch__leaves">
+                <a class="arch-branch__leaf" href="futuro.html#dopo-scuola">
+                  <span data-icon="arrow_right"></span>
+                  <span>Cosa voglio fare dopo</span>
+                </a>
+                <a class="arch-branch__leaf" href="futuro.html#sogni">
+                  <span data-icon="arrow_right"></span>
+                  <span>I miei sogni</span>
+                </a>
+                <a class="arch-branch__leaf" href="futuro.html#autonomie">
+                  <span data-icon="arrow_right"></span>
+                  <span>Autonomie quotidiane</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aggiornamenti & Vetrina Rapida -->
+    <section class="section" id="aggiornamenti" aria-labelledby="aggiornamenti-heading">
+      <div class="container">
+        <div class="updates-panel">
+          <div class="section-header section-header--split" style="margin-bottom:0;">
+            <div>
+              <div class="section-eyebrow">
+                <span class="pulse-dot pulse-dot--cyan" aria-hidden="true"></span>
+                <span>Diario di bordo // Aggiornamenti del sito</span>
+              </div>
+              <h2 id="aggiornamenti-heading">Ultime novità del mio progetto</h2>
+              <p class="section-lead">
+                Qui tengo traccia dei passi fatti per costruire questo sito insieme agli agenti AI e ai miei docenti.
+              </p>
+            </div>
+            <span class="badge badge--mint">
+              <span data-icon="sync"></span>
+              <span>Versione v0.2 • A.S. 2026-2027</span>
+            </span>
+          </div>
+
+          <div class="updates-grid">
+            <!-- Colonna sinistra: Diario aggiornamenti -->
+            <div class="updates-feed">
+              <article class="feed-item">
+                <div class="feed-item__meta">
+                  <span>A.S. 2026-2027 // Tappa 02</span>
+                  <span class="badge badge--cyan">Home Online</span>
+                </div>
+                <h3 style="font-size:1.15rem;margin:0;">Nasce la pagina Home del mio Cyber-Folio</h3>
+                <p style="font-size:var(--text-sm);color:var(--text-muted);">
+                  Ho preparato la Home con il mio avatar exosuit, i 4 pilastri della presentazione e la mappa completa. Funziona anche offline senza Internet.
+                </p>
+              </article>
+
+              <article class="feed-item">
+                <div class="feed-item__meta">
+                  <span>A.S. 2026-2027 // Tappa 01</span>
+                  <span class="badge badge--purple">Design &amp; Supereroi</span>
+                </div>
+                <h3 style="font-size:1.15rem;margin:0;">Stile Obsidian Cyber Protocol e 17 personaggi pronti</h3>
+                <p style="font-size:var(--text-sm);color:var(--text-muted);">
+                  Sono pronti i colori del sito, il pulsante Alto Contrasto e le immagini ottimizzate dei miei supereroi (con i loro nomi d'arte).
+                </p>
+              </article>
+
+              <article class="feed-item">
+                <div class="feed-item__meta">
+                  <span>Prossimi passi // In lavorazione</span>
+                  <span class="badge badge--amber">Prossime sezioni</span>
+                </div>
+                <h3 style="font-size:1.15rem;margin:0;">In arrivo: Chi sono, Percorso, Fumetti e Futuro</h3>
+                <p style="font-size:var(--text-sm);color:var(--text-muted);">
+                  Costruiremo una pagina alla volta, aggiungendo le mie passioni, i robot LEGO Spike, le tavole dei miei fumetti e il mio futuro.
+                </p>
+              </article>
+            </div>
+
+            <!-- Colonna destra: Accessi rapidi & Sito precedente -->
+            <aside class="updates-sidebar" aria-label="Azioni rapide">
+              <div class="updates-sidebar__head">
+                <span>// ACCESSI RAPIDI &amp; ARCHIVI</span>
+                <span class="pulse-dot pulse-dot--cyan" aria-hidden="true"></span>
+              </div>
+
+              <div class="quick-actions-list">
+                <!-- Segnaposto predisposto per il sito precedente di Marco (RF-17) -->
+                <div class="quick-action quick-action--highlight quick-action--disabled" role="note" aria-label="Il mio sito precedente in preparazione">
+                  <div>
+                    <div style="font-weight:700;color:var(--text-strong);">Il mio sito precedente (Archivio LEGO Spike)</div>
+                    <div style="font-family:var(--font-mono);font-size:var(--text-xs);color:var(--primary-fixed-dim);">
+                      Collegamento esterno in preparazione — verrà inserito nella sezione Percorso
+                    </div>
+                  </div>
+                  <span data-icon="smart_toy" style="color:var(--primary-accent);"></span>
+                </div>
+
+                <a class="quick-action" href="chi-sono.html">
+                  <span>Vai al Modulo 1: Chi sono</span>
+                  <span data-icon="arrow_forward" style="color:var(--secondary);"></span>
+                </a>
+
+                <a class="quick-action" href="percorso/come-ho-costruito-il-sito.html">
+                  <span>Come ho costruito questo sito con l'IA</span>
+                  <span data-icon="auto_awesome" style="color:var(--primary-accent);"></span>
+                </a>
+
+                <a class="quick-action" href="#mappa-architettura" data-open-sitemap>
+                  <span>Apri la Mappa completa del sito</span>
+                  <span data-icon="account_tree" style="color:var(--tertiary-fixed-dim);"></span>
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Barra Zero Cul-de-Sac condivisa (gestita da js/shell.js) -->
+  <nav id="site-action-deck"></nav>
+
+  <!-- Footer condiviso (gestito da js/shell.js) -->
+  <footer id="site-footer"></footer>
+
+  <!-- Script locali offline-first -->
+  <script src="js/icons.js"></script>
+  <script src="js/shell.js"></script>
+</body>
+</html>

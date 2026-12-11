@@ -1,0 +1,63 @@
+name: Pubblica il sito su GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Verifica e prepara il sito
+    runs-on: ubuntu-latest
+    steps:
+      - name: Scarica il repository
+        uses: actions/checkout@v4
+
+      - name: Controlli base di qualità e compatibilità offline
+        run: |
+          if [ ! -f "site/index.html" ]; then
+            echo "::error::Manca il file site/index.html"
+            exit 1
+          fi
+
+          # Verifica che non siano rimasti CDN obbligatori o URL temporanei di Stitch
+          if grep -rnE "cdn\.tailwindcss\.com|lh3\.googleusercontent\.com" site/ --include="*.html" --include="*.css" --include="*.js"; then
+            echo "::error::Trovati riferimenti a CDN esterni o immagini remote non offline-safe in site/"
+            exit 1
+          fi
+
+          # Avviso se ci sono link o immagini con percorsi assoluti da radice (es. src="/img/...")
+          if grep -rnE '(src|href)="/[^/]' site/ --include="*.html"; then
+            echo "::warning::Trovati percorsi assoluti da radice in site/. Preferire sempre percorsi relativi per il funzionamento offline."
+          fi
+
+          echo "Controlli completati con successo."
+
+      - name: Configura GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Carica l'artefatto statico (solo cartella site/)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./site
+
+  deploy:
+    name: Pubblica su GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy su GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

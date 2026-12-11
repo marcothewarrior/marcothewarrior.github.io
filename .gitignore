@@ -1,0 +1,66 @@
+# ==============================================================================
+# .gitignore — marcothewarrior.github.io (Sito statico GitHub Pages)
+# ==============================================================================
+
+# --- Sistema operativo ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Editor e IDE ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+*.bak
+*.orig
+
+# --- File temporanei, log e ambiente locale ---
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+.env
+.env.*
+!.env.example
+
+# --- Cartelle locali per agenti AI / cache strumenti ---
+.antigravity/
+.claude/
+.cursor/
+.windsurf/
+.codex/
+.aider*
+
+# --- Dipendenze/cache opzionali (se usati strumenti di verifica locali) ---
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Materiali grezzi o bozze non destinati alla pubblicazione ---
+# (I fumetti originali ad alta risoluzione e le bozze private restano fuori dal repo)
+raw-scans/
+scansioni-originali/
+private/
+bozze-private/
+*.psd
+*.xcf
+*.ai
+*.tif
+*.tiff
+*.raw

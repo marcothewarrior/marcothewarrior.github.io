@@ -1,0 +1,552 @@
+/* ============================================================================
+   components.css — Catalogo componenti riutilizzabili Obsidian Cyber Protocol
+   ============================================================================ */
+
+/* --- Pulsanti (area tattile minima 44×44 px) --- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  min-height: 48px;
+  padding: 0 var(--space-lg);
+  border-radius: var(--radius-md);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: transform var(--ease-fast), box-shadow var(--ease-fast), background var(--ease-fast), border-color var(--ease-fast);
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: var(--primary-accent);
+  color: var(--on-primary-accent);
+  box-shadow: var(--glow-cyan);
+}
+
+.btn-primary:hover {
+  background: var(--primary-fixed);
+  color: var(--on-primary-accent);
+  box-shadow: var(--glow-cyan-strong);
+}
+
+.btn-secondary {
+  background: var(--surface-high);
+  color: var(--text-strong);
+  border-color: rgba(0, 240, 255, 0.45);
+}
+
+.btn-secondary:hover {
+  background: var(--surface-highest);
+  border-color: var(--primary-accent);
+  color: var(--primary);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--primary-fixed);
+  border-color: var(--border-hairline);
+}
+
+.btn-ghost:hover {
+  background: var(--surface-high);
+  border-color: var(--primary-accent);
+  color: var(--text-strong);
+}
+
+.btn--sm {
+  min-height: var(--touch-min);
+  padding: 0 var(--space-md);
+  font-size: var(--text-sm);
+}
+
+/* --- Badge e Status Pill --- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border: 1px solid transparent;
+}
+
+.badge--cyan {
+  background: rgba(0, 240, 255, 0.14);
+  color: var(--primary-fixed);
+  border-color: rgba(0, 240, 255, 0.4);
+}
+
+.badge--purple {
+  background: rgba(168, 85, 247, 0.2);
+  color: var(--secondary-fixed);
+  border-color: rgba(192, 132, 252, 0.45);
+}
+
+.badge--mint {
+  background: rgba(16, 185, 129, 0.18);
+  color: var(--tertiary);
+  border-color: rgba(78, 222, 163, 0.45);
+}
+
+.badge--amber {
+  background: rgba(245, 158, 11, 0.2);
+  color: var(--amber-light);
+  border-color: rgba(251, 191, 36, 0.45);
+}
+
+.badge--neutral {
+  background: var(--surface-high);
+  color: var(--text-muted);
+  border-color: var(--border-hairline);
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.pulse-dot--cyan {
+  background: var(--primary-accent);
+  box-shadow: 0 0 8px var(--primary-accent);
+}
+
+.pulse-dot--mint {
+  background: var(--tertiary-fixed-dim);
+  box-shadow: 0 0 8px var(--tertiary-fixed-dim);
+}
+
+.pulse-dot--purple {
+  background: var(--secondary);
+  box-shadow: 0 0 8px var(--secondary);
+}
+
+/* --- Eyebrow / Intestazione Sezione --- */
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+@media (min-width: 900px) {
+  .section-header--split {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--primary-fixed-dim);
+}
+
+.section-lead {
+  color: var(--text-muted);
+  font-size: var(--text-base);
+  max-width: 60ch;
+}
+
+/* --- Speech Balloon Olografico (Messaggio di Marco in prima persona) --- */
+.speech-balloon {
+  position: relative;
+  background: rgba(29, 31, 39, 0.94);
+  border: 1.5px solid rgba(0, 240, 255, 0.45);
+  border-radius: var(--radius-xl);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.speech-balloon__head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.speech-balloon__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: rgba(0, 240, 255, 0.14);
+  border: 1px solid rgba(0, 240, 255, 0.45);
+  color: var(--primary-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.speech-balloon__kicker {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--primary-fixed-dim);
+  margin-bottom: 2px;
+}
+
+.speech-balloon__foot {
+  margin-top: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  background: rgba(11, 14, 21, 0.72);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+/* --- Card Cyber Generica a 3 Livelli --- */
+.cyber-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xl);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-md);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--ease-normal), border-color var(--ease-fast);
+}
+
+.cyber-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(0, 240, 255, 0.55);
+}
+
+/* --- 4 Pilastri Cards (fedeli a Google Stitch) --- */
+.pillar-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  transition: transform var(--ease-normal), box-shadow var(--ease-normal);
+}
+
+.pillar-card:hover {
+  transform: translateY(-4px);
+}
+
+.pillar-card--purple {
+  background: linear-gradient(180deg, rgba(35, 23, 54, 0.96) 0%, rgba(22, 19, 36, 0.98) 100%);
+  border: 2px solid #a855f7;
+  box-shadow: var(--glow-purple);
+}
+
+.pillar-card--cyan {
+  background: linear-gradient(180deg, rgba(14, 34, 46, 0.96) 0%, rgba(13, 24, 36, 0.98) 100%);
+  border: 2px solid #00f0ff;
+  box-shadow: 0 10px 30px -10px rgba(0, 240, 255, 0.35);
+}
+
+.pillar-card--amber {
+  background: linear-gradient(180deg, rgba(46, 28, 12, 0.96) 0%, rgba(28, 20, 14, 0.98) 100%);
+  border: 2px solid #f59e0b;
+  box-shadow: var(--glow-amber);
+}
+
+.pillar-card--emerald {
+  background: linear-gradient(180deg, rgba(14, 40, 30, 0.96) 0%, rgba(12, 28, 22, 0.98) 100%);
+  border: 2px solid #10b981;
+  box-shadow: var(--glow-emerald);
+}
+
+html[data-theme="high-contrast"] .pillar-card {
+  background: #111111;
+  border: 2px solid #ffffff;
+  box-shadow: none;
+}
+
+.pillar-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.pillar-card__icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.pillar-card--purple .pillar-card__icon {
+  background: rgba(168, 85, 247, 0.22);
+  border: 1.5px solid #c084fc;
+  color: #f3e8ff;
+}
+
+.pillar-card--cyan .pillar-card__icon {
+  background: rgba(0, 240, 255, 0.18);
+  border: 1.5px solid #00f0ff;
+  color: #00f0ff;
+}
+
+.pillar-card--amber .pillar-card__icon {
+  background: rgba(245, 158, 11, 0.22);
+  border: 1.5px solid #fbbf24;
+  color: #fde68a;
+}
+
+.pillar-card--emerald .pillar-card__icon {
+  background: rgba(16, 185, 129, 0.22);
+  border: 1.5px solid #34d399;
+  color: #a7f3d0;
+}
+
+.pillar-card__tag {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+}
+
+.pillar-card--purple .pillar-card__tag {
+  background: #a855f7;
+  color: #ffffff;
+}
+
+.pillar-card--cyan .pillar-card__tag {
+  background: #00dbe9;
+  color: #002022;
+}
+
+.pillar-card--amber .pillar-card__tag {
+  background: #f59e0b;
+  color: #2c1200;
+}
+
+.pillar-card--emerald .pillar-card__tag {
+  background: #10b981;
+  color: #002113;
+}
+
+.pillar-card__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: var(--space-md);
+}
+
+.pillar-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--text-strong);
+  transition: filter var(--ease-fast), background var(--ease-fast);
+}
+
+.pillar-chip:hover {
+  filter: brightness(1.2);
+  color: var(--text-strong);
+}
+
+.pillar-card--purple .pillar-chip {
+  background: rgba(168, 85, 247, 0.2);
+  border: 1px solid rgba(192, 132, 252, 0.45);
+}
+
+.pillar-card--cyan .pillar-chip {
+  background: rgba(0, 240, 255, 0.16);
+  border: 1px solid rgba(0, 240, 255, 0.45);
+}
+
+.pillar-card--amber .pillar-chip {
+  background: rgba(245, 158, 11, 0.18);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+}
+
+.pillar-card--emerald .pillar-chip {
+  background: rgba(16, 185, 129, 0.18);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+}
+
+.pillar-card__cta {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px var(--space-md);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: filter var(--ease-fast), transform var(--ease-fast);
+}
+
+.pillar-card__cta:hover {
+  filter: brightness(1.1);
+}
+
+.pillar-card--purple .pillar-card__cta {
+  background: linear-gradient(90deg, #9333ea 0%, #a855f7 100%);
+  color: #ffffff;
+}
+
+.pillar-card--cyan .pillar-card__cta {
+  background: linear-gradient(90deg, #00dbe9 0%, #00f0ff 100%);
+  color: #002022;
+}
+
+.pillar-card--amber .pillar-card__cta {
+  background: linear-gradient(90deg, #d97706 0%, #f59e0b 100%);
+  color: #2c1200;
+}
+
+.pillar-card--emerald .pillar-card__cta {
+  background: linear-gradient(90deg, #059669 0%, #10b981 100%);
+  color: #002113;
+}
+
+html[data-theme="high-contrast"] .pillar-card__cta {
+  background: var(--primary-accent);
+  color: #000000;
+}
+
+/* --- Feed Aggiornamenti & Azioni Rapide --- */
+.feed-item {
+  background: rgba(11, 14, 21, 0.88);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  transition: border-color var(--ease-fast);
+}
+
+.feed-item:hover {
+  border-color: var(--primary-accent);
+}
+
+.feed-item__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.quick-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  min-height: 52px;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--surface-high);
+  border: 1px solid var(--border-hairline);
+  color: var(--text-strong);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: var(--text-sm);
+  transition: background var(--ease-fast), border-color var(--ease-fast);
+}
+
+.quick-action:hover {
+  background: var(--surface-highest);
+  border-color: var(--primary-accent);
+  color: var(--primary);
+}
+
+.quick-action--highlight {
+  background: rgba(0, 240, 255, 0.12);
+  border-color: rgba(0, 240, 255, 0.5);
+}
+
+/* --- Componenti predisposti per WU-03..WU-06 --- */
+.steps-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+@media (min-width: 768px) {
+  .steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .steps-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.step-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.step-card__num {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--primary-accent);
+  color: var(--on-primary-accent);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,152 @@
+/* ============================================================================
+   tokens.css — Design System "Obsidian Cyber Protocol"
+   Derivato dal progetto Google Stitch (projects/18003714696272516346)
+   100% offline-first, compatibile WCAG 2.2 AA e Modalità Alto Contrasto.
+   ============================================================================ */
+
+:root {
+  /* --- Superfici (Surface Stratification) --- */
+  --bg-ground: #0a0d14;
+  --surface: #10131a;
+  --surface-lowest: #0b0e15;
+  --surface-low: #191b23;
+  --surface-card: #1d1f27;
+  --surface-high: #272a32;
+  --surface-highest: #32353d;
+  --surface-bright: #363941;
+
+  /* --- Testo e Bordi --- */
+  --text-primary: #e1e2ec;
+  --text-strong: #f8fafc;
+  --text-muted: #b9cacb;
+  --outline: #849495;
+  --outline-subtle: #3b494b;
+  --border-hairline: rgba(132, 148, 149, 0.28);
+
+  /* --- Accenti Primari (Cyan Core) --- */
+  --primary: #dbfcff;
+  --primary-accent: #00f0ff;
+  --primary-fixed: #7df4ff;
+  --primary-fixed-dim: #00dbe9;
+  --on-primary-accent: #002022;
+  --on-primary-container: #00363a;
+
+  /* --- Accenti Secondari (Viola / Identità & Fumetti) --- */
+  --secondary: #ddb7ff;
+  --secondary-fixed: #f0dbff;
+  --secondary-container: #6f00be;
+  --secondary-bright: #a855f7;
+  --on-secondary: #ffffff;
+
+  /* --- Accenti Terziari (Verde Mint / Robotica & Futuro) --- */
+  --tertiary: #d8ffe7;
+  --tertiary-container: #65f2b5;
+  --tertiary-fixed-dim: #4edea3;
+  --emerald: #10b981;
+  --on-tertiary: #002113;
+
+  /* --- Accenti Ambra / Fumetti --- */
+  --amber: #f59e0b;
+  --amber-light: #fcd34d;
+  --amber-pale: #fde68a;
+  --on-amber: #2c1200;
+
+  /* --- Stato / Errore --- */
+  --danger: #ffb4ab;
+  --danger-container: #93000a;
+
+  /* --- Luminescenze (Photonic Glow) --- */
+  --glow-cyan: 0 0 20px rgba(0, 240, 255, 0.35);
+  --glow-cyan-strong: 0 0 28px rgba(0, 240, 255, 0.55);
+  --glow-purple: 0 10px 30px -10px rgba(168, 85, 247, 0.38);
+  --glow-amber: 0 10px 30px -10px rgba(245, 158, 11, 0.38);
+  --glow-emerald: 0 10px 30px -10px rgba(16, 185, 129, 0.38);
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-header: 0 2px 16px rgba(0, 0, 0, 0.5);
+
+  /* --- Tipografia (Offline-safe con fallback ad alta leggibilità) --- */
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", "Verdana", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "Space Mono", "Cascadia Mono", "Consolas", ui-monospace, monospace;
+
+  /* Scala tipografica leggibile anche da proiettore */
+  --text-xs: 0.8125rem;      /* 13px */
+  --text-sm: 0.9375rem;      /* 15px */
+  --text-base: 1.125rem;     /* 18px — corpo minimo Easy-to-Read */
+  --text-lg: 1.25rem;        /* 20px */
+  --text-h3: 1.5rem;         /* 24px */
+  --text-h2: clamp(1.75rem, 2.8vw, 2.5rem);
+  --text-h1: clamp(2.25rem, 4.5vw, 3.5rem);
+
+  /* --- Ritmo Spaziature (base 8px) --- */
+  --space-xs: 0.25rem;   /* 4px */
+  --space-sm: 0.5rem;    /* 8px */
+  --space-md: 1rem;      /* 16px */
+  --space-lg: 1.5rem;    /* 24px */
+  --space-xl: 2.5rem;    /* 40px */
+  --space-2xl: 4rem;     /* 64px */
+
+  /* --- Forme e Layout --- */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-pill: 9999px;
+
+  --container-max: 1440px;
+  --header-height: 82px;
+  --touch-min: 44px;
+
+  /* --- Transizioni --- */
+  --ease-fast: 160ms ease;
+  --ease-normal: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ============================================================================
+   MODALITÀ ALTO CONTRASTO / LETTURA FACILITATA
+   Attivabile dal pulsante "Contrasto" nell'header (salvata in localStorage).
+   ============================================================================ */
+html[data-theme="high-contrast"] {
+  --bg-ground: #000000;
+  --surface: #000000;
+  --surface-lowest: #000000;
+  --surface-low: #0a0a0a;
+  --surface-card: #111111;
+  --surface-high: #1a1a1a;
+  --surface-highest: #242424;
+
+  --text-primary: #ffffff;
+  --text-strong: #ffffff;
+  --text-muted: #f1f5f9;
+  --outline: #ffffff;
+  --outline-subtle: #ffffff;
+  --border-hairline: rgba(255, 255, 255, 0.75);
+
+  --primary: #ffffff;
+  --primary-accent: #ffe600;
+  --primary-fixed: #fff380;
+  --primary-fixed-dim: #ffe600;
+  --on-primary-accent: #000000;
+  --on-primary-container: #000000;
+
+  --secondary: #ff8cff;
+  --secondary-fixed: #ffd6ff;
+  --secondary-bright: #ff8cff;
+  --tertiary: #7dffb3;
+  --tertiary-container: #7dffb3;
+  --tertiary-fixed-dim: #7dffb3;
+  --emerald: #7dffb3;
+  --amber: #ffe600;
+  --amber-light: #ffe600;
+
+  --glow-cyan: none;
+  --glow-cyan-strong: none;
+  --glow-purple: none;
+  --glow-amber: none;
+  --glow-emerald: none;
+  --shadow-card: none;
+  --shadow-header: none;
+
+  --text-base: 1.25rem;  /* 20px per massima leggibilità */
+  --text-sm: 1.0625rem;  /* 17px */
+}
