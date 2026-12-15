@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Come ho costruito questo sito con l'IA — Marco | Project Cyber-Folio</title>
+  <meta name="description" content="Come Marco ha progettato, guidato e pubblicato questo sito web personale lavorando con agenti AI, Google Stitch e GitHub Pages.">
+  <link rel="icon" type="image/png" href="../img/emblema-marco.png">
+
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/percorso.css">
+</head>
+<body id="top" data-page="come-ho-costruito" data-root="..">
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+  <div class="ambient-conduits" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--cyan"></div>
+    <div class="ambient-orb ambient-orb--purple"></div>
+  </div>
+
+  <header id="site-header">
+    <noscript>
+      <div class="container" style="padding:16px 0;">
+        <a href="../index.html">Home</a> | <a href="../percorso.html">Il mio percorso</a> | <strong>Come ho costruito il sito</strong>
+      </div>
+    </noscript>
+  </header>
+
+  <main id="main-content">
+    <!-- Barra Telemetria & Breadcrumb -->
+    <section class="section--tight" aria-label="Posizione nel sito">
+      <div class="container">
+        <div class="telemetry-bar">
+          <div class="telemetry-bar__crumbs">
+            <span class="badge badge--cyan">
+              <span class="pulse-dot pulse-dot--cyan" aria-hidden="true"></span>
+              SPECIALE IA
+            </span>
+            <span aria-hidden="true">/</span>
+            <a href="../index.html">HOME</a>
+            <span aria-hidden="true">/</span>
+            <a href="../percorso.html">IL MIO PERCORSO</a>
+            <span aria-hidden="true">/</span>
+            <strong style="color:var(--primary);">COME HO COSTRUITO IL SITO</strong>
+          </div>
+          <div class="telemetry-bar__right">
+            <span>Tappa 5 di 6 • Colloquio di Maturità</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="section" aria-labelledby="costruzione-title">
+      <div class="container">
+        <div class="percorso-hero">
+          <div class="section-eyebrow">
+            <span data-icon="auto_awesome"></span>
+            <span>Progetto Informatica // Io, l'IA e GitHub</span>
+          </div>
+          <h1 id="costruzione-title" style="margin:0;">Come ho costruito questo sito insieme all'IA</h1>
+          <p>
+            Questo sito web non è stato fatto tutto da solo da un computer: io sono il <strong>direttore del progetto</strong>! Ho scelto i colori cyber, il mio avatar, i testi e i miei supereroi.
+          </p>
+          <p>
+            Insieme ai miei docenti e agli agenti di Intelligenza Artificiale abbiamo trasformato le mie idee in pagine vere in <strong>HTML, CSS e JavaScript</strong>, pubblicate sul mio account GitHub personale (<code>marcothewarrior.github.io</code>).
+          </p>
+          <div>
+            <a class="btn btn-secondary btn--sm" href="../percorso.html">
+              <span data-icon="arrow_back"></span>
+              <span>Torna a Il mio percorso</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Il ciclo di lavoro in 4 passi -->
+    <section class="section section--dark" aria-labelledby="ciclo-title">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">
+            <span data-icon="sync"></span>
+            <span>Il mio metodo di lavoro</span>
+          </div>
+          <h2 id="ciclo-title">Come lavoro con l'agente AI</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-card__num" aria-hidden="true">1</span>
+            <h3 style="font-size:1.2rem;">Penso a cosa voglio</h3>
+            <p style="font-size:var(--text-sm);color:var(--text-muted);">
+              Decido una piccola modifica per volta: ad esempio aggiungere un nuovo fumetto o cambiare una frase.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__num" aria-hidden="true">2</span>
+            <h3 style="font-size:1.2rem;">Scrivo una richiesta chiara</h3>
+            <p style="font-size:var(--text-sm);color:var(--text-muted);">
+              Do istruzioni semplici all'agente AI, che segue sempre le regole scritte nel file <code>AGENTS.md</code>.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__num" aria-hidden="true">3</span>
+            <h3 style="font-size:1.2rem;">Guardo nel browser</h3>
+            <p style="font-size:var(--text-sm);color:var(--text-muted);">
+              Apro la pagina sul mio computer per controllare se mi piace. Se qualcosa non va, chiedo di cambiarlo o torno indietro con Git.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__num" aria-hidden="true">4</span>
+            <h3 style="font-size:1.2rem;">Salvo e pubblico</h3>
+            <p style="font-size:var(--text-sm);color:var(--text-muted);">
+              Con un <code>push</code> su GitHub, il robot automatico (<strong>GitHub Actions</strong>) controlla il sito e lo mette online in pochi secondi!
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schede Prompt e Architettura -->
+    <section class="section" aria-labelledby="strumenti-title">
+      <div class="container">
+        <div class="grid-2">
+          <article class="area-card area-card--cyan">
+            <div class="area-card__head">
+              <div class="area-card__title-group">
+                <div class="area-card__icon">
+                  <span data-icon="terminal"></span>
+                </div>
+                <div>
+                  <span class="badge badge--cyan">Le mie schede prompt</span>
+                  <h2 id="strumenti-title" style="font-size:1.4rem;margin:6px 0 0;">Esempi di richieste all'IA</h2>
+                </div>
+              </div>
+            </div>
+            <p style="font-size:var(--text-sm);">
+              Per lavorare bene con l'IA uso frasi brevi e chiare, una richiesta alla volta:
+            </p>
+            <div class="prompt-card">
+              "Nella pagina Chi sono aggiungi una card per la mia passione per la palestra."
+            </div>
+            <div class="prompt-card">
+              "Aggiungi il mio nuovo fumetto nel file fumetti.js. Le immagini sono nella cartella site/fumetti/..."
+            </div>
+            <div class="prompt-card">
+              "Spiegami in modo semplice cosa hai cambiato e dove devo guardare."
+            </div>
+          </article>
+
+          <article class="area-card area-card--mint">
+            <div class="area-card__head">
+              <div class="area-card__title-group">
+                <div class="area-card__icon">
+                  <span data-icon="shield"></span>
+                </div>
+                <div>
+                  <span class="badge badge--mint">Scelte tecniche</span>
+                  <h2 style="font-size:1.4rem;margin:6px 0 0;">Perché questo sito è speciale</h2>
+                </div>
+              </div>
+            </div>
+            <ul class="bullet-list">
+              <li><span class="bullet-list__dot" style="color:var(--tertiary-fixed-dim);" data-icon="check_circle"></span><span><strong>Funziona anche offline:</strong> posso aprirlo da chiavetta USB senza Internet, così al colloquio sono sempre al sicuro.</span></li>
+              <li><span class="bullet-list__dot" style="color:var(--tertiary-fixed-dim);" data-icon="check_circle"></span><span><strong>Accessibile a tutti:</strong> ha testi chiari, navigazione da tastiera e il pulsante <strong>Contrasto</strong> sempre in alto.</span></li>
+              <li><span class="bullet-list__dot" style="color:var(--tertiary-fixed-dim);" data-icon="check_circle"></span><span><strong>Facile da aggiornare:</strong> per aggiungere un nuovo fumetto non devo toccare l'HTML, basta aggiornare un solo file di dati!</span></li>
+              <li><span class="bullet-list__dot" style="color:var(--tertiary-fixed-dim);" data-icon="check_circle"></span><span><strong>Rispetta la privacy:</strong> nessun tracciamento, nessun dato personale sensibile e solo i nomi da supereroe per i personaggi.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav id="site-action-deck"></nav>
+  <footer id="site-footer"></footer>
+
+  <script src="../js/icons.js"></script>
+  <script src="../js/shell.js"></script>
+</body>
+</html>

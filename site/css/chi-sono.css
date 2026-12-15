@@ -1,0 +1,276 @@
+/* ============================================================================
+   chi-sono.css — Stili specifici per la sezione "Chi sono" (Modulo 01)
+   Accenti Viola (#a855f7 / #ddb7ff) + Cyan (#00f0ff) — Obsidian Cyber Protocol
+   ============================================================================ */
+
+.page-hero--purple {
+  position: relative;
+}
+
+.progress-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  background: var(--surface-low);
+  border: 1px solid rgba(168, 85, 247, 0.4);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md) var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.progress-bar-track {
+  width: 100%;
+  max-width: 280px;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-highest);
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, #9333ea 0%, #00f0ff 100%);
+}
+
+/* --- Tessera del Supereroe (Carta d'identità) --- */
+.hero-id-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+  background: linear-gradient(155deg, rgba(35, 23, 54, 0.92) 0%, rgba(17, 21, 31, 0.98) 65%);
+  border: 2px solid rgba(168, 85, 247, 0.75);
+  border-radius: var(--radius-xl);
+  padding: var(--space-lg);
+  box-shadow: var(--glow-purple), var(--shadow-card);
+}
+
+@media (min-width: 960px) {
+  .hero-id-card {
+    grid-template-columns: 320px 1fr;
+    padding: var(--space-xl);
+    align-items: center;
+  }
+}
+
+html[data-theme="high-contrast"] .hero-id-card {
+  background: #111111;
+  border: 2px solid #ffffff;
+  box-shadow: none;
+}
+
+.hero-id-card__portrait {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.hero-id-card__img-wrap {
+  width: 100%;
+  max-width: 300px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 2px solid rgba(0, 240, 255, 0.55);
+  background: radial-gradient(circle at 50% 25%, #241b3a 0%, #0b0e15 80%);
+  aspect-ratio: 3 / 4;
+}
+
+.hero-id-card__img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: top center;
+}
+
+.hero-id-card__facts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+@media (min-width: 600px) {
+  .hero-id-card__facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.id-fact {
+  background: rgba(11, 14, 21, 0.8);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+
+.id-fact__label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  color: var(--secondary);
+  margin-bottom: 2px;
+}
+
+.id-fact__value {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--text-strong);
+  font-size: 1.05rem;
+}
+
+/* --- Card Passioni --- */
+.passion-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  border-top: 3px solid var(--secondary-bright);
+  border-radius: var(--radius-xl);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--ease-normal), border-color var(--ease-fast);
+}
+
+.passion-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary-accent);
+}
+
+.passion-card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.passion-card__icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-lg);
+  background: rgba(168, 85, 247, 0.18);
+  border: 1.5px solid rgba(192, 132, 252, 0.55);
+  color: var(--secondary-fixed);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.passion-card--cyan {
+  border-top-color: var(--primary-accent);
+}
+
+.passion-card--cyan .passion-card__icon {
+  background: rgba(0, 240, 255, 0.14);
+  border-color: rgba(0, 240, 255, 0.5);
+  color: var(--primary-accent);
+}
+
+.passion-card--amber {
+  border-top-color: var(--amber);
+}
+
+.passion-card--amber .passion-card__icon {
+  background: rgba(245, 158, 11, 0.18);
+  border-color: rgba(251, 191, 36, 0.5);
+  color: var(--amber-light);
+}
+
+.passion-card--mint {
+  border-top-color: var(--emerald);
+}
+
+.passion-card--mint .passion-card__icon {
+  background: rgba(16, 185, 129, 0.18);
+  border-color: rgba(78, 222, 163, 0.5);
+  color: var(--tertiary-fixed-dim);
+}
+
+/* --- Superpoteri (Medaglie & Badge) --- */
+.superpower-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+@media (min-width: 900px) {
+  .superpower-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.superpower-badge {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  background: rgba(11, 14, 21, 0.88);
+  border: 1.5px solid rgba(0, 240, 255, 0.35);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+}
+
+.superpower-badge--highlight {
+  border-color: rgba(168, 85, 247, 0.75);
+  background: linear-gradient(135deg, rgba(35, 23, 54, 0.85) 0%, rgba(11, 14, 21, 0.95) 100%);
+}
+
+html[data-theme="high-contrast"] .superpower-badge,
+html[data-theme="high-contrast"] .superpower-badge--highlight {
+  background: #111111;
+  border: 2px solid #ffffff;
+}
+
+.superpower-badge__medal {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: rgba(0, 240, 255, 0.16);
+  border: 2px solid var(--primary-accent);
+  color: var(--primary-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.superpower-badge--highlight .superpower-badge__medal {
+  background: rgba(168, 85, 247, 0.25);
+  border-color: var(--secondary);
+  color: var(--secondary-fixed);
+}
+
+/* --- Persone Importanti --- */
+.people-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xl);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.people-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.quote-box {
+  margin-top: var(--space-lg);
+  padding: var(--space-lg);
+  border-radius: var(--radius-xl);
+  background: rgba(168, 85, 247, 0.12);
+  border: 1.5px solid rgba(192, 132, 252, 0.45);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}

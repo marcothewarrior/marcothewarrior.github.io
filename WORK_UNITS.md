@@ -30,11 +30,11 @@ flowchart TD
 | **WU-00** | Setup Repository, `.gitignore`, CI/CD, Governance AI | — | ✅ Completata | Progetto globale |
 | **WU-01** | Design System CSS, Shell JS condivisa & Asset locali | WU-00 | ✅ Completata | Design System `Obsidian Cyber Protocol` |
 | **WU-02** | Pagina Home (`site/index.html`) | WU-01 | ✅ Completata | `Home - Mission Control Portfolio` (`5cfd16060d254f599a4d0f3968f713f8`) |
-| **WU-03** | Sezione Chi sono (`site/chi-sono.html`) | WU-01 | ⏳ Pronta per assegnazione | `Chi Sono - Profilo Studente` (`8deb80642eb44fec8cb4054cc28fd5c3`) |
-| **WU-04** | Sezione Il mio percorso + Come ho costruito il sito | WU-01 | ⏳ Pronta per assegnazione | `Il mio percorso a scuola` (`4acc7ed7cdb34f98b145260fb7bdfc08`) |
-| **WU-05** | I miei fumetti, Personaggi, Lettore & Fumetti con l'IA | WU-01 | ⏳ Pronta per assegnazione | `I miei fumetti - Modulo 03` (`9e2f299046e146a189b3ba93929ffbfa`) |
-| **WU-06** | Sezione Il mio futuro (`site/futuro.html`) | WU-01 | ⏳ Pronta per assegnazione | `Il mio futuro - Modulo 04` (`161445a6f1624009a590a72fda882182`) |
-| **WU-07** | Modalità Presentazione Colloquio, Sintesi Vocale & EN | WU-02..06 | ⏳ In attesa | Master Navigation Conduit (HUD) |
+| **WU-03** | Sezione Chi sono (`site/chi-sono.html`) | WU-01 | ✅ Completata | `Chi Sono - Profilo Studente` (`8deb80642eb44fec8cb4054cc28fd5c3`) |
+| **WU-04** | Sezione Il mio percorso + Come ho costruito il sito | WU-01 | ✅ Completata | `Il mio percorso a scuola` (`4acc7ed7cdb34f98b145260fb7bdfc08`) |
+| **WU-05** | I miei fumetti, Personaggi, Lettore & Fumetti con l'IA | WU-01 | ✅ Completata | `I miei fumetti - Modulo 03` (`9e2f299046e146a189b3ba93929ffbfa`) |
+| **WU-06** | Sezione Il mio futuro (`site/futuro.html`) | WU-01 | ✅ Completata | `Il mio futuro - Modulo 04` (`161445a6f1624009a590a72fda882182`) |
+| **WU-07** | Modalità Presentazione Colloquio, Sintesi Vocale & EN | WU-02..06 | ⏳ Pronta per assegnazione | Master Navigation Conduit (HUD) |
 | **WU-08** | Audit WCAG 2.2 AA, Test Offline USB & Deploy Live | WU-07 | ⏳ In attesa | Tutto il sito |
 
 ---

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi sono — Marco | Project Cyber-Folio</title>
+  <meta name="description" content="Chi sono: la tessera da supereroe di Marco, le passioni (palestra, pizza speck e zola, fumetti, videogame, LEGO), il gruppo teatrale Ikigai e le persone importanti.">
+  <link rel="icon" type="image/png" href="img/emblema-marco.png">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/chi-sono.css">
+</head>
+<body id="top" data-page="chi-sono" data-root=".">
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+  <div class="ambient-conduits" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--purple"></div>
+    <div class="ambient-orb ambient-orb--cyan"></div>
+  </div>
+
+  <header id="site-header">
+    <noscript>
+      <div class="container" style="padding:16px 0;">
+        <a href="index.html">Home</a> | <strong>Chi sono</strong> | <a href="percorso.html">Il mio percorso</a> | <a href="fumetti.html">I miei fumetti</a> | <a href="futuro.html">Il mio futuro</a>
+      </div>
+    </noscript>
+  </header>
+
+  <main id="main-content">
+    <!-- Barra Telemetria & Breadcrumb -->
+    <section class="section--tight" aria-label="Posizione nel sito">
+      <div class="container">
+        <div class="telemetry-bar">
+          <div class="telemetry-bar__crumbs">
+            <span class="badge badge--purple">
+              <span class="pulse-dot pulse-dot--purple" aria-hidden="true"></span>
+              MODULO 01
+            </span>
+            <span aria-hidden="true">/</span>
+            <a href="index.html">HOME</a>
+            <span aria-hidden="true">/</span>
+            <strong style="color:var(--secondary-fixed);">CHI SONO</strong>
+          </div>
+          <div class="telemetry-bar__right">
+            <span>IIS "A. Greppi" • 5ª Informatica • A.S. 2026-2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro + Tessera del Supereroe -->
+    <section class="section page-hero--purple" id="carta-identita" aria-labelledby="chi-sono-title">
+      <div class="container">
+        <div class="progress-strip" aria-label="Avanzamento presentazione">
+          <div>
+            <div class="section-eyebrow" style="color:var(--secondary);">
+              <span data-icon="badge"></span>
+              <span>Pilastro 01 // Identità &amp; Passioni</span>
+            </div>
+            <h1 id="chi-sono-title" style="margin:6px 0 0;">Chi sono</h1>
+          </div>
+          <div style="min-width:220px;">
+            <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:var(--text-xs);margin-bottom:6px;">
+              <span>Avanzamento colloquio</span>
+              <strong style="color:var(--secondary-fixed);">25% • Modulo 1 di 4</strong>
+            </div>
+            <div class="progress-bar-track" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" aria-label="Modulo 1 di 4">
+              <div class="progress-bar-fill" style="width:25%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scheda grafica stile Tessera del Supereroe -->
+        <article class="hero-id-card" aria-label="La mia carta d'identità da supereroe">
+          <div class="hero-id-card__portrait">
+            <span class="badge badge--purple">Tessera del Supereroe // ID-01</span>
+            <div class="hero-id-card__img-wrap">
+              <img
+                src="img/avatar-marco-exosuit.png"
+                alt="Avatar di Marco con armatura exosuit cyber e linee luminose"
+                width="325"
+                height="776"
+              >
+            </div>
+            <span class="badge badge--cyan">Alias fumetti: Marcon Storm</span>
+          </div>
+
+          <div>
+            <div class="section-eyebrow">
+              <span data-icon="shield"></span>
+              <span>La mia carta d'identità</span>
+            </div>
+            <h2>Ciao! Io sono Marco</h2>
+            <p>
+              Sono uno studente della classe <strong>5ª Informatica</strong> all'<strong>IIS "A. Greppi"</strong> di Monticello Brianza.
+            </p>
+            <p>
+              Sono una persona curiosa, socievole e con il sorriso pronto. Mi piace stare con gli altri, ma amo anche avere i miei momenti tranquilli nella mia cameretta per pensare, giocare e disegnare.
+            </p>
+            <p>
+              Quando mi piace qualcosa ci metto tantissimo impegno. Tra le storie che amo di più c'è il confronto tra l'<strong>Orlando Furioso</strong> di Ariosto e <strong>Batman</strong>: due eroi diversi, ma uniti dal senso di giustizia e dal coraggio.
+            </p>
+
+            <div class="hero-id-card__facts">
+              <div class="id-fact">
+                <span class="id-fact__label">Nome</span>
+                <span class="id-fact__value">Marco</span>
+              </div>
+              <div class="id-fact">
+                <span class="id-fact__label">Scuola e Classe</span>
+                <span class="id-fact__value">IIS "A. Greppi" — 5ª Informatica</span>
+              </div>
+              <div class="id-fact">
+                <span class="id-fact__label">Anno Scolastico</span>
+                <span class="id-fact__value">A.S. 2026-2027 (Maturità 2027)</span>
+              </div>
+              <div class="id-fact">
+                <span class="id-fact__label">Territorio</span>
+                <span class="id-fact__value">Brianza (Monticello Brianza)</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Le cose che mi piacciono -->
+    <section class="section section--dark" id="passioni" aria-labelledby="passioni-title">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <div class="section-eyebrow" style="color:var(--secondary);">
+              <span data-icon="heart"></span>
+              <span>Passioni quotidiane</span>
+            </div>
+            <h2 id="passioni-title">Le cose che mi piacciono</h2>
+          </div>
+          <p class="section-lead">
+            Queste sono le attività che mi fanno stare bene, mi danno energia e accendono la mia fantasia.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="passion-card passion-card--mint">
+            <div class="passion-card__head">
+              <div class="passion-card__icon">
+                <span data-icon="fitness"></span>
+              </div>
+              <div>
+                <span class="badge badge--mint">Sport &amp; Energia</span>
+                <h3 style="margin:6px 0 0;font-size:1.3rem;">La palestra</h3>
+              </div>
+            </div>
+            <p>
+              Mi piace allenarmi in palestra con i pesi e gli attrezzi. Fare sport mi aiuta a tenermi in forma, diventare più forte e scaricare le energie in modo positivo.
+            </p>
+          </article>
+
+          <article class="passion-card passion-card--amber">
+            <div class="passion-card__head">
+              <div class="passion-card__icon">
+                <span data-icon="star"></span>
+              </div>
+              <div>
+                <span class="badge badge--amber">Cibo preferito</span>
+                <h3 style="margin:6px 0 0;font-size:1.3rem;">Pizza speck e zola!</h3>
+              </div>
+            </div>
+            <p>
+              Se devo scegliere la mia cena preferita, non ho dubbi: una bella pizza speck e zola! È il modo migliore per festeggiare un bel risultato.
+            </p>
+          </article>
+
+          <article class="passion-card">
+            <div class="passion-card__head">
+              <div class="passion-card__icon">
+                <span data-icon="brush"></span>
+              </div>
+              <div>
+                <span class="badge badge--purple">Creatività</span>
+                <h3 style="margin:6px 0 0;font-size:1.3rem;">Fumetti e supereroi</h3>
+              </div>
+            </div>
+            <p>
+              Amo i fumetti d'azione con protagonisti i supereroi. Invento storie e le disegno a mano su carta, poi le arricchisco con i colori e con l'Intelligenza Artificiale.
+            </p>
+          </article>
+
+          <article class="passion-card passion-card--cyan">
+            <div class="passion-card__head">
+              <div class="passion-card__icon">
+                <span data-icon="gamepad"></span>
+              </div>
+              <div>
+                <span class="badge badge--cyan">Gioco &amp; Sfide</span>
+                <h3 style="margin:6px 0 0;font-size:1.3rem;">Videogame</h3>
+              </div>
+            </div>
+            <p>
+              Mi diverte tantissimo giocare con i videogame, esplorare mondi futuristici e superare livelli e sfide digitali sempre più difficili.
+            </p>
+          </article>
+
+          <article class="passion-card passion-card--amber">
+            <div class="passion-card__head">
+              <div class="passion-card__icon">
+                <span data-icon="smart_toy"></span>
+              </div>
+              <div>
+                <span class="badge badge--amber">Costruzioni</span>
+                <h3 style="margin:6px 0 0;font-size:1.3rem;">Mattoncini LEGO</h3>
+              </div>
+            </div>
+            <p>
+              Mi piace progettare e costruire con i mattoncini LEGO. A scuola questa passione è diventata anche robotica con <strong>LEGO Spike</strong>!
+            </p>
+          </article>
+
+          <article class="passion-card passion-card--cyan">
+            <div class="passion-card__head">
+              <div class="passion-card__icon">
+                <span data-icon="terminal"></span>
+              </div>
+              <div>
+                <span class="badge badge--cyan">Tecnologia</span>
+                <h3 style="margin:6px 0 0;font-size:1.3rem;">Computer e IA</h3>
+              </div>
+            </div>
+            <p>
+              Uso il computer ogni giorno per creare i miei progetti: presentazioni, fumetti, schede e questo sito web realizzato insieme agli agenti AI.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Le cose che so fare bene (I miei superpoteri) -->
+    <section class="section" id="superpoteri" aria-labelledby="superpoteri-title">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <div class="section-eyebrow">
+              <span data-icon="bolt"></span>
+              <span>Punti di forza &amp; Talenti</span>
+            </div>
+            <h2 id="superpoteri-title">I miei superpoteri</h2>
+          </div>
+          <p class="section-lead">
+            Ogni supereroe ha i suoi poteri speciali. Ecco le cose che so fare bene e che mi rendono orgoglioso di me.
+          </p>
+        </div>
+
+        <div class="superpower-list">
+          <article class="superpower-badge superpower-badge--highlight">
+            <div class="superpower-badge__medal">
+              <span data-icon="theater"></span>
+            </div>
+            <div>
+              <span class="badge badge--purple" style="margin-bottom:8px;">Talento sul palco</span>
+              <h3>Recitazione: "Sono un attore fenomenale!"</h3>
+              <p>
+                Recito con il mio gruppo teatrale <strong>Ikigai</strong>. Sul palco mi esprimo con energia, interpreto personaggi diversi e mi diverto tantissimo davanti al pubblico.
+              </p>
+            </div>
+          </article>
+
+          <article class="superpower-badge">
+            <div class="superpower-badge__medal">
+              <span data-icon="brush"></span>
+            </div>
+            <div>
+              <span class="badge badge--cyan" style="margin-bottom:8px;">Immaginazione</span>
+              <h3>Creare fumetti e supereroi</h3>
+              <p>
+                So inventare interi mondi con tanti personaggi diversi (come <strong>Marcon Storm</strong>, <strong>Scarlet Diva</strong> e <strong>Royal Man</strong>), disegnandoli a mano e costruendo le loro avventure.
+              </p>
+            </div>
+          </article>
+
+          <article class="superpower-badge">
+            <div class="superpower-badge__medal">
+              <span data-icon="gamepad"></span>
+            </div>
+            <div>
+              <span class="badge badge--mint" style="margin-bottom:8px;">Strategia</span>
+              <h3>Videogame e costruzioni LEGO</h3>
+              <p>
+                Ho pazienza e precisione: mi piace progettare costruzioni con i LEGO e affrontare le sfide dei videogame con costanza fino a raggiungere l'obiettivo.
+              </p>
+            </div>
+          </article>
+
+          <article class="superpower-badge superpower-badge--highlight">
+            <div class="superpower-badge__medal">
+              <span data-icon="home"></span>
+            </div>
+            <div>
+              <span class="badge badge--purple" style="margin-bottom:8px;">Il mio spazio</span>
+              <h3>La mia cameretta è un rifugio sicuro</h3>
+              <p>
+                La mia cameretta è il mio luogo di serenità, concentrazione e relax. Lì posso ricaricare le energie, ascoltare le mie idee e far nascere nuovi fumetti.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Le persone importanti -->
+    <section class="section section--dark" id="persone-importanti" aria-labelledby="persone-title">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <div class="section-eyebrow" style="color:var(--secondary);">
+              <span data-icon="verified"></span>
+              <span>La mia squadra</span>
+            </div>
+            <h2 id="persone-title">Le persone importanti</h2>
+          </div>
+          <p class="section-lead">
+            Nessun supereroe vince da solo. Queste sono le persone che mi accompagnano e mi sostengono ogni giorno.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="people-card">
+            <div class="people-card__top">
+              <h3 style="margin:0;">La mia famiglia</h3>
+              <span class="badge badge--purple">Casa &amp; Affetti</span>
+            </div>
+            <p>
+              I miei genitori (<strong>mamma e papà</strong>) e mia sorella <strong>Amelia</strong>. Sono il mio punto di riferimento più grande: mi sostengono sempre e credono in me.
+            </p>
+          </article>
+
+          <article class="people-card">
+            <div class="people-card__top">
+              <h3 style="margin:0;">I miei insegnanti di Villa Greppi</h3>
+              <span class="badge badge--cyan">Scuola</span>
+            </div>
+            <p>
+              Tutti i docenti e gli educatori della mia scuola. Con loro vivo ogni giorno un ambiente accogliente e sereno dove imparo tante cose utili.
+            </p>
+          </article>
+
+          <article class="people-card">
+            <div class="people-card__top">
+              <h3 style="margin:0;">Il mio allenatore di palestra</h3>
+              <span class="badge badge--mint">Sport</span>
+            </div>
+            <p>
+              Mi segue negli esercizi, mi insegna la tecnica giusta e mi dà la carica per migliorarmi allenamento dopo allenamento.
+            </p>
+          </article>
+
+          <article class="people-card">
+            <div class="people-card__top">
+              <h3 style="margin:0;">I responsabili del gruppo teatrale Ikigai</h3>
+              <span class="badge badge--amber">Teatro &amp; Amici</span>
+            </div>
+            <p>
+              Le persone che guidano il mio gruppo teatrale <strong>Ikigai</strong>: con loro preparo gli spettacoli, faccio amicizia e mi diverto tantissimo a recitare.
+            </p>
+          </article>
+        </div>
+
+        <div class="quote-box">
+          <div>
+            <div class="section-eyebrow" style="color:var(--secondary-fixed);">Prossimo passo del racconto</div>
+            <p style="margin:4px 0 0;color:var(--text-strong);">
+              Ora che mi conosci, vieni a scoprire i miei cinque anni all'IIS Villa Greppi!
+            </p>
+          </div>
+          <a class="btn btn-primary" href="percorso.html">
+            <span>Vai al Modulo 2: Il mio percorso</span>
+            <span data-icon="arrow_forward"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav id="site-action-deck"></nav>
+  <footer id="site-footer"></footer>
+
+  <script src="js/icons.js"></script>
+  <script src="js/shell.js"></script>
+</body>
+</html>

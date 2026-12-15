@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I miei fumetti — Marco | Project Cyber-Folio</title>
+  <meta name="description" content="I fumetti d'azione e supereroi inventati e disegnati da Marco: galleria storie, universo dei 18 personaggi, lettore tavola per tavola e laboratori con l'IA.">
+  <link rel="icon" type="image/png" href="img/emblema-marco.png">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/fumetti.css">
+</head>
+<body id="top" data-page="fumetti" data-root=".">
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+  <div class="ambient-conduits" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--purple"></div>
+    <div class="ambient-orb ambient-orb--cyan"></div>
+  </div>
+
+  <header id="site-header">
+    <noscript>
+      <div class="container" style="padding:16px 0;">
+        <a href="index.html">Home</a> | <a href="chi-sono.html">Chi sono</a> | <a href="percorso.html">Il mio percorso</a> | <strong>I miei fumetti</strong> | <a href="futuro.html">Il mio futuro</a>
+      </div>
+    </noscript>
+  </header>
+
+  <main id="main-content">
+    <!-- Barra Telemetria & Breadcrumb -->
+    <section class="section--tight" aria-label="Posizione nel sito">
+      <div class="container">
+        <div class="telemetry-bar">
+          <div class="telemetry-bar__crumbs">
+            <span class="badge badge--amber">
+              <span class="pulse-dot pulse-dot--cyan" aria-hidden="true"></span>
+              MODULO 03
+            </span>
+            <span aria-hidden="true">/</span>
+            <a href="index.html">HOME</a>
+            <span aria-hidden="true">/</span>
+            <strong style="color:var(--amber-light);">I MIEI FUMETTI</strong>
+          </div>
+          <div class="telemetry-bar__right">
+            <span>Storie e disegni originali © Marco (CC BY-NC-ND 4.0)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero Fumetti -->
+    <section class="section" aria-labelledby="fumetti-title">
+      <div class="container">
+        <div class="fumetti-hero">
+          <div class="fumetti-hero__top">
+            <div>
+              <div class="section-eyebrow" style="color:var(--amber-light);">
+                <span data-icon="brush"></span>
+                <span>Pilastro 03 // Creatività, Supereroi &amp; IA</span>
+              </div>
+              <h1 id="fumetti-title" style="margin-top:6px;">I miei fumetti</h1>
+            </div>
+
+            <div class="fumetti-progress">
+              <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:var(--text-xs);margin-bottom:6px;">
+                <span>Avanzamento colloquio</span>
+                <strong style="color:var(--amber-light);">75% • Modulo 3 di 4</strong>
+              </div>
+              <div class="fumetti-progress__bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Modulo 3 di 4">
+                <div class="fumetti-progress__fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <p>
+            Disegnare fumetti su carta è la mia passione più grande! Invento supereroi originali con poteri speciali che vivono avventure sempre diverse.
+          </p>
+          <p>
+            Qui puoi sfogliare le mie storie nel <strong>lettore tavola per tavola</strong>, conoscere tutti i <strong>18 personaggi</strong> del mio universo e scoprire come unisco il disegno a mano con l'Intelligenza Artificiale.
+          </p>
+
+          <div style="display:flex;flex-wrap:wrap;gap:var(--space-sm);">
+            <a class="btn btn-primary" href="fumetti/lettore.html">
+              <span data-icon="book"></span>
+              <span>Apri il Lettore Fumetti</span>
+              <span data-icon="arrow_forward"></span>
+            </a>
+            <a class="btn btn-secondary" href="#personaggi">
+              <span data-icon="shield"></span>
+              <span>Scopri i 18 Supereroi</span>
+            </a>
+            <a class="btn btn-secondary" href="#fumetti-ia">
+              <span data-icon="auto_awesome"></span>
+              <span>I miei fumetti e l'IA</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galleria Fumetti (caricata da fumetti/fumetti.js) -->
+    <section class="section section--dark" id="galleria" aria-labelledby="galleria-title">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <div class="section-eyebrow" style="color:var(--amber-light);">
+              <span data-icon="book"></span>
+              <span>Archivio storie // Aggiornabile da fumetti.js</span>
+            </div>
+            <h2 id="galleria-title">Le mie storie a fumetti</h2>
+          </div>
+          <p class="section-lead">
+            Scegli una copertina e clicca su <strong>Leggi il fumetto</strong> per aprirlo tavola per tavola con dialoghi in italiano e inglese.
+          </p>
+        </div>
+
+        <div id="comics-gallery-grid" class="grid-3">
+          <noscript>
+            <p>Attiva JavaScript per vedere la galleria dinamica, oppure apri direttamente il <a href="fumetti/lettore.html">Lettore fumetti</a>.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Universo dei Personaggi (caricato da fumetti/personaggi.js) -->
+    <section class="section" id="personaggi" aria-labelledby="personaggi-title">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <div class="section-eyebrow" style="color:var(--secondary);">
+              <span data-icon="shield"></span>
+              <span>Cyber-Verse // 18 Supereroi Originali</span>
+            </div>
+            <h2 id="personaggi-title">L'universo dei miei personaggi</h2>
+          </div>
+          <p class="section-lead">
+            I miei supereroi tornano in tante missioni diverse! Usa i pulsanti qui sotto per filtrare la squadra.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtra personaggi per gruppo">
+          <button type="button" class="filter-btn" data-char-filter="tutti" aria-pressed="true">Tutti (18)</button>
+          <button type="button" class="filter-btn" data-char-filter="protagonisti" aria-pressed="false">Protagonisti (3)</button>
+          <button type="button" class="filter-btn" data-char-filter="famiglia" aria-pressed="false">Famiglia Storm (4)</button>
+          <button type="button" class="filter-btn" data-char-filter="alleati" aria-pressed="false">Alleati Cyber-Verse (11)</button>
+        </div>
+
+        <p id="characters-count" style="font-family:var(--font-mono);font-size:var(--text-xs);color:var(--text-muted);margin-bottom:var(--space-md);">
+          Caricamento personaggi...
+        </p>
+
+        <div id="characters-roster-grid" class="roster-grid"></div>
+      </div>
+    </section>
+
+    <!-- Come nasce un mio fumetto (4 tappe) -->
+    <section class="section section--dark" id="come-nasce" aria-labelledby="come-nasce-title">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <div class="section-eyebrow" style="color:var(--amber-light);">
+              <span data-icon="layers"></span>
+              <span>Dietro le quinte</span>
+            </div>
+            <h2 id="come-nasce-title">Come nasce un mio fumetto</h2>
+          </div>
+          <p class="section-lead">
+            Dalla matita sul foglio fino alla pubblicazione sul mio sito: ecco i miei 4 passi.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-card__num" aria-hidden="true">1</span>
+            <h3 style="font-size:1.2rem;">Idea e matita su carta</h3>
+            <p style="font-size:var(--text-sm);color:var(--text-muted);">
+              Invento la storia e i dialoghi. Disegno i miei supereroi a mano libera su carta, poi ripasso i contorni con la china.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__num" aria-hidden="true">2</span>
+            <h3 style="font-size:1.2rem;">Scansione digitale</h3>
+            <p style="font-size:var(--text-sm);color:var(--text-muted);">
+              Scansiono il foglio, raddrizzo l'immagine e salvo le pagine in ordine nella cartella del fumetto.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__num" aria-hidden="true">3</span>
+            <h3 style="font-size:1.2rem;">Colori e supporto IA</h3>
+            <p style="font-size:var(--text-sm);color:var(--text-muted);">
+              Aggiungo i colori, le luci al neon e sperimento con l'IA per i fondali o la traduzione dei dialoghi in inglese.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__num" aria-hidden="true">4</span>
+            <h3 style="font-size:1.2rem;">Pubblicazione sul sito</h3>
+            <p style="font-size:var(--text-sm);color:var(--text-muted);">
+              Scrivo i dialoghi e il testo alternativo in <code>fumetti.js</code> e pubblico il nuovo fumetto su GitHub Pages!
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione speciale: I miei fumetti e l'IA (RF-18) -->
+    <section class="section" id="fumetti-ia" aria-labelledby="fumetti-ia-title">
+      <div class="container">
+        <div class="ai-comics-box">
+          <div class="section-header" style="margin-bottom:0;">
+            <div class="section-eyebrow">
+              <span data-icon="auto_awesome"></span>
+              <span>Laboratorio speciale // Disegno a mano + Tecnologia</span>
+            </div>
+            <h2 id="fumetti-ia-title">I miei fumetti e l'Intelligenza Artificiale</h2>
+            <p class="section-lead">
+              Mi piace disegnare a mano con la mia fantasia, e mi diverte usare l'IA come un aiutante creativo per nuove idee e colori!
+            </p>
+          </div>
+
+          <div class="grid-2">
+            <article class="cyber-card">
+              <div>
+                <span class="badge badge--cyan" style="margin-bottom:10px;">Storie &amp; Dialoghi</span>
+                <h3>Inventare idee con i prompt</h3>
+                <p style="font-size:var(--text-sm);color:var(--text-muted);">
+                  Chiedo all'agente AI spunti per nuovi colpi di scena, nomi di missioni o battute divertenti per i balloon, poi scelgo quello che mi piace e lo disegno io su carta.
+                </p>
+              </div>
+            </article>
+
+            <article class="cyber-card">
+              <div>
+                <span class="badge badge--purple" style="margin-bottom:10px;">Personaggi Tech</span>
+                <h3>Robot e armature cyber</h3>
+                <p style="font-size:var(--text-sm);color:var(--text-muted);">
+                  Nel mio universo ci sono armature cibernetiche come <strong>Marcon Storm</strong> e <strong>Iron Chiara</strong>: la mia passione per l'Informatica e i robot LEGO Spike ispira le mie storie!
+                </p>
+              </div>
+            </article>
+
+            <article class="cyber-card">
+              <div>
+                <span class="badge badge--amber" style="margin-bottom:10px;">Mano vs IA</span>
+                <h3>Il mio tratto resta unico</h3>
+                <p style="font-size:var(--text-sm);color:var(--text-muted);">
+                  Confronto i miei bozzetti fatti a mano con le immagini elaborate al computer: l'IA aiuta con luci e colori, ma <strong>l'immaginazione e il cuore della storia sono sempre miei</strong>.
+                </p>
+              </div>
+            </article>
+
+            <article class="cyber-card">
+              <div>
+                <span class="badge badge--mint" style="margin-bottom:10px;">Accessibilità &amp; Inglese</span>
+                <h3>Dialoghi tradotti in inglese</h3>
+                <p style="font-size:var(--text-sm);color:var(--text-muted);">
+                  Con il supporto dell'IA e dei docenti traduco i dialoghi dei miei fumetti anche in inglese, così puoi leggerli in due lingue nel <a href="fumetti/lettore.html">lettore interattivo</a>!
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav id="site-action-deck"></nav>
+  <footer id="site-footer"></footer>
+
+  <!-- Dati locali offline-safe + logica galleria/roster -->
+  <script src="js/icons.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="fumetti/fumetti.js"></script>
+  <script src="fumetti/personaggi.js"></script>
+  <script src="js/lettore.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lettore Fumetti — Marco | Project Cyber-Folio</title>
+  <meta name="description" content="Lettore fumetto interattivo tavola per tavola di Marco con pulsanti grandi, frecce tastiera, swipe mobile, zoom e trascrizione dialoghi in italiano e inglese.">
+  <link rel="icon" type="image/png" href="../img/emblema-marco.png">
+
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/fumetti.css">
+</head>
+<body id="top" data-page="fumetti" data-root="..">
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+  <div class="ambient-conduits" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--purple"></div>
+    <div class="ambient-orb ambient-orb--cyan"></div>
+  </div>
+
+  <header id="site-header">
+    <noscript>
+      <div class="container" style="padding:16px 0;">
+        <a href="../index.html">Home</a> | <a href="../fumetti.html">I miei fumetti</a> | <strong>Lettore</strong>
+      </div>
+    </noscript>
+  </header>
+
+  <main id="main-content">
+    <!-- Barra Telemetria & Breadcrumb -->
+    <section class="section--tight" aria-label="Posizione nel sito">
+      <div class="container">
+        <div class="telemetry-bar">
+          <div class="telemetry-bar__crumbs">
+            <span class="badge badge--amber">LETTORE FUMETTI</span>
+            <span aria-hidden="true">/</span>
+            <a href="../index.html">HOME</a>
+            <span aria-hidden="true">/</span>
+            <a href="../fumetti.html">I MIEI FUMETTI</a>
+            <span aria-hidden="true">/</span>
+            <strong style="color:var(--amber-light);">TAVOLA PER TAVOLA</strong>
+          </div>
+          <div class="telemetry-bar__right">
+            <a class="btn btn-secondary btn--sm" href="../fumetti.html">
+              <span data-icon="arrow_back"></span>
+              <span>Torna alla Galleria</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lettore Interattivo -->
+    <section class="section" aria-labelledby="reader-comic-title">
+      <div class="container">
+        <div class="reader-shell">
+          <!-- Selettore storia -->
+          <div>
+            <div class="section-eyebrow" style="color:var(--amber-light);margin-bottom:8px;">
+              <span data-icon="book"></span>
+              <span>Scegli quale storia leggere</span>
+            </div>
+            <div id="reader-comic-selector" class="reader-selector" role="group" aria-label="Seleziona il fumetto"></div>
+          </div>
+
+          <!-- Scheda del fumetto corrente -->
+          <div class="cyber-card" style="gap:var(--space-sm);">
+            <h1 id="reader-comic-title" style="font-size:clamp(1.6rem,3vw,2.4rem);margin:0;">Caricamento fumetto...</h1>
+            <p id="reader-comic-why" style="font-size:var(--text-sm);color:var(--text-muted);margin:0;"></p>
+            <div id="reader-comic-heroes" class="comic-card__heroes" aria-label="Protagonisti della storia"></div>
+          </div>
+
+          <!-- Toolbar contatore & zoom -->
+          <div class="reader-toolbar">
+            <div>
+              <div id="reader-page-counter" class="reader-counter">Pagina 1 di 3</div>
+              <div id="reader-page-title" style="font-size:var(--text-sm);color:var(--text-muted);"></div>
+            </div>
+            <div class="reader-controls" aria-label="Controlli zoom">
+              <button type="button" class="btn btn-secondary btn--sm" id="reader-zoom-out" aria-label="Riduci zoom">
+                <span data-icon="zoom_out"></span>
+                <span>-</span>
+              </button>
+              <button type="button" class="btn btn-ghost btn--sm" id="reader-zoom-reset" aria-label="Ripristina zoom al 100%">
+                100%
+              </button>
+              <button type="button" class="btn btn-secondary btn--sm" id="reader-zoom-in" aria-label="Aumenta zoom">
+                <span data-icon="zoom_in"></span>
+                <span>+</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Stage tavola (supporta swipe mobile e frecce tastiera) -->
+          <div id="reader-stage" class="reader-stage">
+            <img id="reader-page-img" class="reader-stage__img" src="../img/avatar-marco-exosuit.png" alt="Tavola del fumetto">
+          </div>
+
+          <!-- Pulsanti grandi Indietro / Avanti -->
+          <div class="reader-nav-big" role="group" aria-label="Cambia tavola del fumetto">
+            <button type="button" class="btn btn-secondary" id="reader-prev-btn">
+              <span data-icon="arrow_back"></span>
+              <span>Indietro</span>
+            </button>
+            <button type="button" class="btn btn-primary" id="reader-next-btn">
+              <span>Avanti</span>
+              <span data-icon="arrow_forward"></span>
+            </button>
+          </div>
+
+          <!-- Trascrizione dialoghi accessibile (IT / EN) + descrizione immagine -->
+          <div class="dialogue-box" aria-labelledby="dialogue-heading">
+            <div class="dialogue-box__head">
+              <div>
+                <div class="section-eyebrow">
+                  <span data-icon="translate"></span>
+                  <span>Accessibilità &amp; Lingue</span>
+                </div>
+                <h2 id="dialogue-heading" style="font-size:1.35rem;margin:4px 0 0;">Trascrizione dei dialoghi</h2>
+              </div>
+              <div style="display:flex;gap:8px;" role="group" aria-label="Lingua dei dialoghi">
+                <button type="button" class="filter-btn" id="lang-it-btn" aria-pressed="true">Italiano</button>
+                <button type="button" class="filter-btn" id="lang-en-btn" aria-pressed="false">English</button>
+              </div>
+            </div>
+
+            <div id="reader-dialogue-text" class="dialogue-text"></div>
+
+            <p style="font-size:var(--text-xs);color:var(--text-muted);margin:0;">
+              <strong>Descrizione della tavola:</strong> <span id="reader-alt-note"></span>
+            </p>
+            <p style="font-family:var(--font-mono);font-size:var(--text-xs);color:var(--text-muted);margin:0;">
+              Suggerimento: puoi cambiare pagina anche con le frecce <strong>←</strong> e <strong>→</strong> della tastiera oppure scorrendo con il dito sullo schermo.
+            </p>
+          </div>
+
+          <div id="reader-live-status" class="sr-only" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav id="site-action-deck"></nav>
+  <footer id="site-footer"></footer>
+
+  <!-- Script locali 100% offline-safe -->
+  <script src="../js/icons.js"></script>
+  <script src="../js/shell.js"></script>
+  <script src="fumetti.js"></script>
+  <script src="../js/lettore.js"></script>
+</body>
+</html>
