@@ -220,5 +220,77 @@ window.PERSONAGGI = [
     descrizione:
       "Unisce magia e combattimento a passo di danza, controllando gli elementi per fermare i nemici, guarire le ferite e aiutare tutta la squadra.",
     storie: ["L'ombra del guardiano cibernetico"]
+  },
+  {
+    id: "the-d-force",
+    codice: "#DF-19",
+    nome: "The D Force",
+    gruppo: "alleati",
+    ruolo: "Squadra di Giovani Supereroi",
+    immagine: "img/personaggi/the-d-force.jpg",
+    poteri: ["Lavoro di squadra", "Giovani eroi", "Giustizia"],
+    descrizione:
+      "Una squadra affiatata di giovani supereroi che uniscono le proprie forze e i loro poteri per combattere insieme per la giustizia e proteggere la comunità.",
+    storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "kan-om-symbiote",
+    codice: "#KO-20",
+    nome: "Kan-Om Symbiote",
+    gruppo: "alleati",
+    ruolo: "Simbionte Demoniaco • Mutaforma",
+    immagine: "img/personaggi/kan-om-symbiote.jpg",
+    poteri: ["Mutaforma", "Invisibilità", "Rigenerazione", "Influenza mentale"],
+    descrizione:
+      "Entità simbiotica dall'aspetto temibile, con occhi di fuoco, denti affilati e lunghi capelli simili a serpenti. Dona forza, mimetismo, invisibilità, rigenerazione e trasferimento mentale di ricordi e conoscenze.",
+    storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "vh-man",
+    codice: "#VH-21",
+    nome: "VH Man",
+    gruppo: "alleati",
+    ruolo: "Principe Divino • Assistente AI",
+    immagine: "img/personaggi/vh-man.jpg",
+    poteri: ["Poteri multiversali divini", "Assistente AI", "Principe del Multiverso"],
+    descrizione:
+      "Principe e figlio del re, è uno degli dei del multiverso nonché fidato assistente AI di Marcon Storm. Possiede gli stessi poteri multiversali dell'eroe, ma elevati a una potenza divina in stile Thor.",
+    storie: ["L'ombra del guardiano cibernetico"]
+  },
+  {
+    id: "alpha-tigers",
+    codice: "#AT-22",
+    nome: "Alpha Tigers",
+    gruppo: "alleati",
+    ruolo: "Squadra Militare • Associazione Segreta",
+    immagine: "img/personaggi/alpha-tigers.jpg",
+    poteri: ["Strategia militare", "Master Claw", "Sergente Blade"],
+    descrizione:
+      "Soldati professionali che guidano le forze in campo e organizzano attacchi strategici. Nel tempo libero Master Claw guida un'associazione segreta di supporto, con la Sergente Blade come responsabile in sua assenza.",
+    storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "princess-leia",
+    codice: "#PL-23",
+    nome: "Princess Leia",
+    gruppo: "alleati",
+    ruolo: "Guerriera Telepatica • Spada Laser",
+    immagine: "img/personaggi/princess-leia.jpg",
+    poteri: ["Telepatia", "Visioni", "Spada laser", "Sopravvivenza spaziale"],
+    descrizione:
+      "Indossa un abito nero, ha capelli neri sciolti e occhi verdi scuri. Dotata di precisione, telepatia, visioni e sopravvivenza nello spazio, padroneggia la connessione a distanza e il combattimento con la spada laser.",
+    storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "starlight",
+    codice: "#SL-24",
+    nome: "Starlight",
+    gruppo: "alleati",
+    ruolo: "Eroina dell'Energia Astrale",
+    immagine: "img/personaggi/starlight.jpg",
+    poteri: ["Luce Stellare", "Energia Astrale"],
+    descrizione:
+      "Eroina legata alla luce stellare e all'energia astrale. Nuovi dettagli, poteri speciali e avventure sono in corso di sviluppo per le prossime storie del Cyber-Verse.",
+    storie: ["Nuove missioni del Cyber-Verse"]
   }
 ];
