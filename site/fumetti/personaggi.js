@@ -286,11 +286,107 @@ window.PERSONAGGI = [
     codice: "#SL-24",
     nome: "Starlight",
     gruppo: "alleati",
-    ruolo: "Eroina dell'Energia Astrale",
+    ruolo: "Eroina Stellare • Guaritrice",
     immagine: "img/personaggi/starlight.jpg",
-    poteri: ["Luce Stellare", "Energia Astrale"],
+    poteri: ["Fusione stellare", "Guarigione", "Volo supersonico", "Energia delle stelle"],
     descrizione:
-      "Eroina legata alla luce stellare e all'energia astrale. Nuovi dettagli, poteri speciali e avventure sono in corso di sviluppo per le prossime storie del Cyber-Verse.",
+      "Fisico asciutto, occhi marroni e lunghi capelli marroni e biondi. Padroneggia la fusione stellare e l'assorbimento dell'energia delle stelle, vola a velocità supersonica e può guarire le persone ferite.",
     storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "the-storm-ladies",
+    codice: "#SL-25",
+    nome: "The Storm Ladies",
+    gruppo: "alleati",
+    ruolo: "Trio Elementale • IIS Greppi",
+    immagine: "img/personaggi/storm-ladies.jpg",
+    poteri: ["Elementi", "Tempesta", "Tornado e Tsunami", "Lava"],
+    descrizione:
+      "Studentesse dell'IIS Greppi unite in un trio elementale. Thunder Girl controlla saette, fuoco e vento; El Shava scatena tornado, tsunami e lancia rocce; Violet Bolt padroneggia il calore e scaglia lava incandescente.",
+    storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "marteria",
+    codice: "#MT-26",
+    nome: "Marteria",
+    gruppo: "alleati",
+    ruolo: "Artista Marziale • Raggio Laser",
+    immagine: "img/personaggi/marteria.jpg",
+    poteri: ["Superagilità", "Arti marziali", "Raggio laser"],
+    descrizione:
+      "Capelli biondi e lisci, occhi azzurri e occhiali speciali. Dotata di superagilità e maestra nelle arti marziali, dai suoi occhiali può scagliare un potente raggio laser.",
+    storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "iron-viper",
+    codice: "#IV-27",
+    nome: "Iron Viper",
+    gruppo: "alleati",
+    ruolo: "Ninja • Corpo a Corpo",
+    immagine: "img/personaggi/iron-viper.jpg",
+    poteri: ["Arti marziali", "Combattimento corpo a corpo", "Agilità ninja"],
+    descrizione:
+      "Capelli corti e marroni, sguardo attento, simpatico e coraggioso. È una ninja esperta nelle arti marziali, molto allenata e fisicamente dotata, specializzata nel combattimento corpo a corpo.",
+    storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "agent-maris",
+    codice: "#AM-28",
+    nome: "Agent Maris",
+    gruppo: "alleati",
+    ruolo: "Agente Corazzato • Volo Supersonico",
+    immagine: "img/personaggi/agent-maris.jpg",
+    poteri: ["Forza sovraumana", "Armatura indistruttibile", "Volo supersonico"],
+    descrizione:
+      "Fascino brizzolato, agile e sempre in forma. Indossa un'armatura indistruttibile che gli conferisce forza sovraumana e gli permette di volare veloce come un missile.",
+    storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "terra-nova",
+    codice: "#TN-29",
+    nome: "Terra Nova",
+    gruppo: "alleati",
+    ruolo: "Controllo della Natura • Terra",
+    immagine: "img/personaggi/terra-nova.jpg",
+    poteri: ["Manipolazione della terra", "Controllo della natura"],
+    descrizione:
+      "Giovane studentessa che si circonda degli elementi naturali per attivare i suoi poteri: sa modellare la terra per creare oggetti e controlla la forza della natura.",
+    storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "crimson-vanguard",
+    codice: "#CV-30",
+    nome: "Crimson Vanguard",
+    gruppo: "alleati",
+    ruolo: "Maestria Armi • Resistenza Cinetica",
+    immagine: "img/personaggi/crimson-vanguard.jpg",
+    poteri: ["Creazione armi", "Empatia", "Forza cinetica"],
+    descrizione:
+      "Giovane eroina amica di Terra Nova, dallo sguardo sereno e simpatico. Evoca e crea armi speciali, possiede grande empatia sul campo di battaglia e acquisisce sempre più forza dal movimento.",
+    storie: ["Nuove missioni del Cyber-Verse"]
+  },
+  {
+    id: "michael-prime",
+    codice: "#MP-31",
+    nome: "Michael Prime",
+    gruppo: "famiglia",
+    ruolo: "Organismo Robotico • Nonno di Marcon Storm",
+    immagine: "img/personaggi/michael-prime.jpg",
+    poteri: ["Cannoni laser", "Armatura Cybertron", "Supporto"],
+    descrizione:
+      "Uno dei nonni di Marcon Storm. Un tempo umano, oggi è un organismo robotico autonomo tornato dal pianeta Cybertron verso la Terra. Come un vero RoboCop, aiuta la polizia, la squadra e la sua famiglia.",
+    storie: ["L'ombra del guardiano cibernetico"]
+  },
+  {
+    id: "sentinel-pino",
+    codice: "#SP-32",
+    nome: "Sentinel Pino",
+    gruppo: "famiglia",
+    ruolo: "Autobot • Nonno di Marcon Storm",
+    immagine: "img/personaggi/sentinel-pino.jpg",
+    poteri: ["Armatura Autobot", "Forza pettorale", "Supporto"],
+    descrizione:
+      "Uno dei nonni di Marcon Storm, tornato dal pianeta Cybertron come potente Autobot. Proprio come Michael Prime, veglia sulla sua famiglia e la accompagna nelle missioni, distinguendosi per i suoi possenti muscoli pettorali.",
+    storie: ["L'ombra del guardiano cibernetico"]
   }
 ];
